@@ -10,6 +10,8 @@
             * The code has been revised to comply with the class-based module structure.
         * `filter_loss_file.py`:
             * Fixed ortholog-paralog loss status conflation if `--annotate_paralogs` is set.
+        * `get_names_from_bed.py`:
+            * Fixed UCSC BigBed track indexing
     * `prepare-input`:
         * Stop codon handling in GTF/GFF3 input;
         * GENCODE-style GTF/GFF3 support;
