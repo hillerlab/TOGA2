@@ -88,8 +88,7 @@ class BedNameRetriever(CommandLineManager):
             line = "\t".join(to_out)
             # output.write(line)
             out_set.add(line)
-        for line in sorted(out_set):
-            output.write(line)
+        output.writelines(x + "\n" for x in sorted(out_set))
 
 
 if __name__ == "__main__":
