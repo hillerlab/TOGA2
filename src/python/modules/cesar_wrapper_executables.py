@@ -3151,7 +3151,7 @@ def ddfs(
             yield from ddfs(groups, new_group, new_path)  # , strand)
 
 
-def cesar_memory_check(block_lengths: List[int], query_length: int) -> float:
+def cesar_memory_check(block_lengths: list[int], query_length: int) -> float:
     """
     Estimates memory consumption for CESAR2.0 . Arguments are:
     :block_lengths: is a list of reference (exon) sequence sizes
@@ -3162,9 +3162,9 @@ def cesar_memory_check(block_lengths: List[int], query_length: int) -> float:
         num_codons = block_length // 3
         num_states += 6 + 6 * num_codons + 1 + 2 + 2 + 22 + 6
         rlength += block_length
-    MEM: int = (
+    MEM: float = (
         (num_states * 4 * 8)
-        + (num_states * query_length * 4)
+        + (num_states * query_length * 0.5)
         + (num_states * 304)
         + (2 * query_length + rlength) * 8
         + (query_length + rlength) * 2 * 1

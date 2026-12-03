@@ -1,3 +1,7 @@
+## v2.0.12
+* `run` mode:
+    * CESAR2 memory calculation formula now matches improved CESAR2 memory handling from commit `b56c4c5`
+
 ## v2.0.11
 * `prepare-input` mode:
     * **Transcript/gene renaming**: Genes/transcripts with illegal symbols are renamed to comply with the TOGA2 naming notation rather than being outright discarded. Mapping between original and corrected names is saved to `rename_map.tsv`. Legacy functionality can be restored with the `--do_not_correct_names` flag.
